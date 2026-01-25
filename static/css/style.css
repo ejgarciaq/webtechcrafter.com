@@ -1,0 +1,116 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #fff;
+    background-color: #000000 !important;
+    overflow: auto;
+    height: 100%;
+}
+
+#constellation-canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+
+
+.content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    z-index: 1;
+    text-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+h1, p {
+    margin: 0;
+}
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #fff;
+  background-color: #000;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+    flex: 1;
+}
+
+header {
+    height: 100vh
+}
+
+.bg-white-translucent {
+    background-color: rgba(255, 255, 255, 0.05); /* 0.2 = 20% de opacidad */
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Estilos textos animados */
+.texto-animado {
+  font-family: monospace;
+  display: inline-block;
+  overflow: hidden;
+  border-right: .15em solid #115dbf;
+  white-space: nowrap;
+  letter-spacing: .10em;
+
+  /* --- LA SOLUCIÓN AQUÍ --- */
+  /* clamp(mínimo, preferido, máximo) */
+  /* Esto hará que la letra se encoja sola antes de romper el padre */
+  font-size: clamp(1.2rem, 3.8vw, 2.8rem); 
+  
+  /* Evita que el h2 sea más ancho que el div padre */
+  max-width: 100%; 
+
+  animation: 
+    typing 3.5s steps(30, end),
+    blink .75s step-end infinite;
+}
+
+@keyframes typing {
+  from { width: 0 }
+  to { width: 100% }
+}
+
+@keyframes blink {
+  from, to { border-color: transparent }
+  50% { border-color: #115dbf; }
+}
+
+
+@media (max-width: 1024px) {
+  .texto-animado {
+    white-space: normal; /* Permite saltar de línea */
+    border-right: none;  /* Quita el cursor para que no quede flotando */
+    animation: none;     /* Desactiva la animación de ancho */
+    font-size: 1.5rem;   /* Tamaño fijo legible para móvil */
+  }
+}
+
+.card-servicio-dark {
+    background: #0b0e11 !important; /* Un negro ligeramente distinto al fondo total */
+    border: none;
+    box-shadow: 0 4px 15px rgba(17, 93, 191, 0.2); /* Sombra azul muy suave */
+    border-radius: 15px;
+}
+
+.card-servicio-dark:hover {
+    background: #000 !important; /* Un negro ligeramente distinto al fondo total */
+    box-shadow: 0 8px 25px rgba(17, 93, 191, 0.5); /* Brillo intenso al pasar el mouse */
+    outline: 1px solid #115dbf;
+}
