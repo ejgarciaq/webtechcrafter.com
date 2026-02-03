@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,82 +9,100 @@
     <link rel="stylesheet" href="static/css/bootstrap.min.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
 </head>
+
 <body>
     <header class="position-relative overflow-hidden">
-    <canvas id="constellation-canvas" class="position-absolute top-0 start-0 w-100 h-100"></canvas>
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark position-absolute w-100">
-        <div class="container-fluid">
-            <a class="navbar-brand" href="#">
-                <img src="static/img/logo.png" alt="Logo" class="d-inline-block align-text-top">
-            </a>
+        <canvas id="constellation-canvas" class="position-absolute top-0 start-0 w-100 h-100"></canvas>
+        <!-- Navbar -->
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark position-relative w-100">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">
+                    <img src="static/img/logo.png" alt="Logo" class="d-inline-block align-text-top">
+                </a>
 
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
 
-            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
-                <ul class="navbar-nav">
-                    <li class="nav-item">
-                        <a class="nav-link active" aria-current="page" href="#">Inicio</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#">Servicios</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#">Portafolio</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#">Contacto</a>
-                    </li>
-                </ul>
-            </div>
-        </div>
-    </nav>
-
-    <div class="position-relative z-1 text-white d-flex flex-column flex-md-row justify-content-center 
+                <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#about">Nosotros</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#servicios">Servicios</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="descargas.html">Descargas</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contacto">Contacto</a>
+                        </li>
+                    </ul>
+                </div>
+        </nav>
+        <!-- End Navbar -->
+        <!-- Hero Section -->
+        <div class="position-relative z-1 text-white d-flex flex-column flex-md-row justify-content-center 
     align-items-center h-100 p-5 text-center text-md-start">
-        
-        <div class="w-100 w-md-50 pe-md-5 mb-4 mb-md-0 contenedor-typewriter text-center bg-black bg-opacity-25 p-4 rounded">
-            <h2 class="texto-animado">Construyendo tu futuro digital</h2>
-            <p class="lead">Creamos <strong>soluciones digitales</strong> a la medida: Desarrollo de software, plataformas
-                 digitales y páginas web personalizadas.</p>
-            <button class="btn btn-primary">Nuestros Servicios</button>
-            <button class="btn btn-light">Contáctanos</button>
+
+            <div
+                class="w-100 w-md-50 pe-md-5 mb-4 mb-md-0 contenedor-typewriter text-center bg-black bg-opacity-25 p-4 rounded">
+                <h2 class="texto-animado">Construyendo tu futuro digital</h2>
+                <p class="lead">Creamos <strong>soluciones digitales</strong> a la medida: Desarrollo de software,
+                    plataformas
+                    digitales y páginas web personalizadas.</p>
+                <a class="btn btn-primary" href="#servicios">Nuestros Servicios</a>
+                <a class="btn btn-light" href="#contacto">Contáctanos</a>
+            </div>
+
+            <div class="w-100 w-md-50 mx-auto ps-md-5 justify-content-center d-flex">
+                <img src="static/img/desarrollo-web.png" alt="Ilustración de desarrollo de software profesional"
+                    class="img-fluid rounded shadow">
+            </div>
+
         </div>
-
-        <div class="w-100 w-md-50 mx-auto ps-md-5 justify-content-center d-flex">
-            <img src="static/img/desarrollo-web.png" alt="Ilustración de desarrollo de software profesional" class="img-fluid rounded shadow">
-        </div>
-
-    </div>
-
+        <!-- End Hero Section -->
     </header>
 
     <main class="container py-5">
-        <section class="container my-5">
+        <!-- Services Section -->
+        <section id="servicios" class="container my-5">
             <div class="text-center mb-5 text-white">
                 <h2 class="display-4">Nuestros Servicios</h2>
                 <p class="lead">Soluciones integrales para tu transformación digital</p>
             </div>
 
-            <div class="row g-6"> <div class="col-12 col-md-6 ">
+            <div class="row g-6">
+                <div class="col-12 col-md-6 ">
                     <div class="card h-100 card-servicio-dark text-white p-3">
                         <div class="card-body text-center">
                             <div class="mb-3">
-                                <i class="fa-solid fa-laptop fa-2xl text-primary mb-3"></i> </div>
+                                <i class="fa-solid fa-laptop fa-2xl text-primary mb-3"></i>
+                            </div>
                             <h5 class="card-title fw-bold">Desarrollo Web</h5>
-                            <p class="card-text">Diseñamos, programamos e implementamos sistemas escalables (ERP, CRM, Intranets y aplicaciones web
-                                ) creados específicamente para automatizar procesos clave y optimizar la gestión interna de su negocio.</p>
+                            <p class="card-text">Diseñamos, programamos e implementamos sistemas escalables (ERP, CRM,
+                                Intranets y aplicaciones web
+                                ) creados específicamente para automatizar procesos clave y optimizar la gestión interna
+                                de su negocio.</p>
                             <ul class="list-unstyled text-start mt-3">
                                 <li class="d-flex align-items-start mb-3">
                                     <i class="fa-solid fa-check-circle text-primary me-3 mt-1"></i>
-                                    <span style="text-align: justify; line-height: 1.5;">Automatización de Procesos y Flujos de Trabajo</span></li>
+                                    <span style="text-align: justify; line-height: 1.5;">Automatización de Procesos y
+                                        Flujos de Trabajo</span>
+                                </li>
                                 <li class="d-flex align-items-start mb-3">
                                     <i class="fa-solid fa-check-circle text-primary me-3 mt-1"></i>
-                                    <span>Sistemas de Gestión (Inventario, Clientes, Facturación)</span></li>
+                                    <span>Sistemas de Gestión (Inventario, Clientes, Facturación)</span>
+                                </li>
                                 <li class="d-flex align-items-start mb-3">
                                     <i class="fa-solid fa-check-circle text-primary me-3 mt-1"></i>
-                                    <span>Integración con Tecnologías Existentes</span></li>
+                                    <span>Integración con Tecnologías Existentes</span>
+                                </li>
                             </ul>
                         </div>
                     </div>
@@ -96,18 +115,24 @@
                                 <i class="fa-solid fa-code fa-2xl text-primary mb-3"></i>
                             </div>
                             <h5 class="card-title fw-bold">Sistemas a Medida</h5>
-                            <p class="card-text">Creamos plataformas digitales profesionales y de alto impacto (Webs corporativas, E-commerce, 
-                                Landing Pages) con un enfoque en la experiencia de usuario (UX/UI), la conversión de ventas y la presencia en línea.</p>
+                            <p class="card-text">Creamos plataformas digitales profesionales y de alto impacto (Webs
+                                corporativas, E-commerce,
+                                Landing Pages) con un enfoque en la experiencia de usuario (UX/UI), la conversión de
+                                ventas y la presencia en línea.</p>
                             <ul class="list-unstyled text-start mt-3">
                                 <li class="d-flex align-items-start mb-3">
                                     <i class="fa-solid fa-check-circle text-primary me-3 mt-1"></i>
-                                    <span style="text-align: justify; line-height: 1.5;">Diseño Responsivo y Optimizado para Móviles</span></li>
+                                    <span style="text-align: justify; line-height: 1.5;">Diseño Responsivo y Optimizado
+                                        para Móviles</span>
+                                </li>
                                 <li class="d-flex align-items-start mb-3">
                                     <i class="fa-solid fa-check-circle text-primary me-3 mt-1"></i>
-                                    <span>E-commerce y Tiendas en Línea Personalizadas</span></li>
+                                    <span>E-commerce y Tiendas en Línea Personalizadas</span>
+                                </li>
                                 <li class="d-flex align-items-start mb-3">
                                     <i class="fa-solid fa-check-circle text-primary me-3 mt-1"></i>
-                                    <span>SEO y Velocidad de Carga Optimizadas</span></li>
+                                    <span>SEO y Velocidad de Carga Optimizadas</span>
+                                </li>
                             </ul>
                         </div>
                     </div>
@@ -115,70 +140,164 @@
 
             </div>
         </section>
-        <section>
+        <!-- End Services Section -->
+        <!-- Why Choose Us Section -->
+        <section id="about" class="container my-5">
             <div class="text-center my-5 text-white">
                 <h2 class="display-4">¿Por qué elegir Webtechcrafter?</h2>
-                <p class="lead">En WebTechCrafter, nos dedicamos a la ingeniería de software y al diseño web profesional 
-                    para empresas y particulares. Con años de experiencia en el sector, nuestro equipo de profesionales está 
+                <p class="lead">En WebTechCrafter, nos dedicamos a la ingeniería de software y al diseño web profesional
+                    para empresas y particulares. Con años de experiencia en el sector, nuestro equipo de profesionales
+                    está
                     comprometido con la creación de soluciones digitales que definen el futuro de su negocio.</p>
-                <p class="lead">Nuestra misión es impulsar el crecimiento y la eficiencia de nuestros clientes a través de 
-                    la programación de software a la medida y el desarrollo de plataformas web de alto rendimiento, escalables y optimizadas.</p>
+                <p class="lead">Nuestra misión es impulsar el crecimiento y la eficiencia de nuestros clientes a través
+                    de
+                    la programación de software a la medida y el desarrollo de plataformas web de alto rendimiento,
+                    escalables y optimizadas.</p>
             </div>
-            <div class="card bg-dark text-white p-4 border-0 shadow">
-    <div class="card-body">
-        <div class="row row-cols-2 g-4">
-            
-            <div class="col d-flex align-items-start">
-                <i class="fa-solid fa-circle-check text-primary me-3 mt-1"></i>
-                <div>
-                    <h6 class="fw-bold mb-1">Profesionalismo</h6>
-                    <p class=" text-justify">Servicio de calidad y atención al detalle.</p>
+            <div class="row">
+                <div class="col-md-6 d-flex justify-content-center align-items-center">
+                    <!-- TU DIV ORIGINAL -->
+                    <div class="card card-servicio-dark text-white p-4 border-0">
+                        <div class="card-body">
+                            <div class="row row-cols-2 g-4">
+
+                                <div class="col d-flex align-items-start ">
+                                    <i class="far fa-check-circle fa-2x me-3 mt-1 icon-outline-glow"></i>
+                                    <div>
+                                        <h6 class="fw-bold mb-1">Profesionalismo</h6>
+                                        <p class="text-justify">Servicio de calidad y atención al detalle.</p>
+                                    </div>
+                                </div>
+
+                                <div class="col d-flex align-items-start">
+                                    <i class="far fa-check-circle fa-2x me-3 mt-1 icon-outline-glow"></i>
+                                    <div>
+                                        <h6 class="fw-bold mb-1">Innovación</h6>
+                                        <p class="text-justify">Soluciones modernas y actualizadas.</p>
+                                    </div>
+                                </div>
+
+                                <div class="col d-flex align-items-start">
+                                    <i class="far fa-check-circle fa-2x me-3 mt-1 icon-outline-glow"></i>
+                                    <div>
+                                        <h6 class="fw-bold mb-1">Confianza</h6>
+                                        <p class="text-justify">Relaciones duraderas con clientes.</p>
+                                    </div>
+                                </div>
+
+                                <div class="col d-flex align-items-start">
+                                    <i class="far fa-check-circle fa-2x me-3 mt-1 icon-outline-glow"></i>
+                                    <div>
+                                        <h6 class="fw-bold mb-1">Eficiencia</h6>
+                                        <p class="text-justify">Soluciones rápidas y efectivas.</p>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SEGUNDO DIV A LA PAR -->
+                <div class="col-md-6 d-flex justify-content-center align-items-center">
+                    <img src="static/img/sobrenosotros.png" alt="Logo" class="d-inline-block align-text-top">
                 </div>
             </div>
-
-            <div class="col d-flex align-items-start">
-                <i class="fa-solid fa-circle-check text-primary me-3 mt-1"></i>
-                <div>
-                    <h6 class="fw-bold mb-1">Innovación</h6>
-                    <p class=" text-justify">Soluciones modernas y actualizadas.</p>
-                </div>
-            </div>
-
-            <div class="col d-flex align-items-start">
-                <i class="fa-solid fa-circle-check text-primary me-3 mt-1"></i>
-                <div>
-                    <h6 class="fw-bold mb-1">Confianza</h6>
-                    <p class=" text-justify">Relaciones duraderas con clientes.</p>
-                </div>
-            </div>
-
-            <div class="col d-flex align-items-start">
-                <i class="fa-solid fa-circle-check text-primary me-3 mt-1"></i>
-                <div>
-                    <h6 class="fw-bold mb-1">Eficiencia</h6>
-                    <p class=" text-justify">Soluciones rápidas y efectivas.</p>
-                </div>
-            </div>
-
-        </div>
-    </div>
-</div>
 
         </section>
+        <!-- End Why Choose Us Section -->
+        <!-- Contact Section -->
+        <section id="contacto" class="container my-5">
+            <div class="text-center my-5 text-white">
+                <h2 class="display-4">Contacto</h2>
+                <p class="lead">Si tienes alguna pregunta o necesitas ayuda con alguno de nuestros servicios, no dudes
+                    en contactarnos.</p>
+            </div>
+
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-md-6 mb-4 mb-md-0">
+                        <img src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80"
+                            alt="Contacto" class="img-fluid rounded shadow">
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="card bg-dark text-white p-4 border-0 shadow">
+                            <div class="card-body">
+                                <form action="enviar.php" method="POST">
+                                    <div class="mb-3">
+                                        <label for="name" class="form-label">Nombre</label>
+                                        <input type="text" class="form-control" id="name" placeholder="Nombre Completo">
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="email" class="form-label">Correo Electrónico</label>
+                                        <input type="email" class="form-control" id="email"
+                                            placeholder="Correo Electrónico">
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="message" class="form-label">Mensaje</label>
+                                        <textarea class="form-control" id="message" rows="3"
+                                            placeholder="Mensaje"></textarea>
+                                    </div>
+                                    <button type="submit" class="btn btn-primary w-100">Enviar</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- End Contact Section -->
 
     </main>
-
-    <footer class=" text-white text-center py-3">
-        <small>
-            &copy; 2025 <a class="text-decoration-none text-white" href="https://www.webtechcrafter.com">webtechcrafter</a> | Todos los derechos reservados
-        </small>
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5 class="fw-bold mb-3">Webtechcrafter</h5>
+                    <p class="small">Desarrollamos soluciones innovadoras para transformar tu
+                        negocio.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5 class="fw-bold mb-3">Enlaces</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="small text-decoration-none text-white">Inicio</a></li>
+                        <li><a href="index.html#about" class="small text-decoration-none text-white">Sobre
+                                Nosotros</a>
+                        </li>
+                        <li><a href="index.html#servicios" class="small text-decoration-none text-white">Servicios</a>
+                        </li>
+                        <li><a href="descargas.html" class="small text-decoration-none text-white">Descargas</a>
+                        </li>
+                        <li><a href="index.html#contacto" class="small text-decoration-none text-white">Contacto</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5 class="fw-bold mb-3">Contacto</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="mailto:info@webtechcrafter.com"
+                                class="small text-decoration-none text-white">info@webtechcrafter.com</a></li>
+                        <li><a href="https://wa.me/+50670635689" class="small text-decoration-none text-white">+506
+                                7063
+                                5689</a></li>
+                    </ul>
+                </div>
+            </div>
+            <small class="justify-content-center d-flex">
+                &copy; 2025&nbsp;<a class="text-decoration-none text-white"
+                    href="https://www.webtechcrafter.com">webtechcrafter</a>&nbsp;| Todos los derechos reservados
+            </small>
+        </div>
     </footer>
+    <!-- End Footer -->
 
-
-    
-
+    <!-- Scripts -->
     <script src="static/js/constellations.js"></script>
     <script src="static/js/bootstrap.bundle.min.js"></script>
+    <!-- End Scripts -->
 
 </body>
+
 </html>
