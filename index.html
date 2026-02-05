@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Webtechcrafter - Constelaciones</title>
+    <title>Webtechcrafter</title>
     <meta name="description"
         content="Expertos en desarrollo de software, plataformas digitales y páginas web personalizadas. Impulsamos tu negocio con soluciones tecnológicas escalables y SEO optimizado.">
     <meta name="keywords"
@@ -249,20 +249,27 @@
                     <div class="col-md-6">
                         <div class="card card-servicio-dark text-white p-4">
                             <div class="card-body">
-                                <form action="enviar.php" method="POST">
+                                <form action="static/enviar.php" method="POST">
+                                    <!-- Honeypot field (hidden from users) -->
+                                    <div style="display:none;">
+                                        <label for="honeypot">No llenar esto si eres humano</label>
+                                        <input type="text" id="honeypot" name="honeypot">
+                                    </div>
+
                                     <div class="mb-3">
                                         <label for="name" class="form-label">Nombre</label>
-                                        <input type="text" class="form-control" id="name" placeholder="Nombre Completo">
+                                        <input type="text" class="form-control" id="name" name="name"
+                                            placeholder="Nombre Completo" required>
                                     </div>
                                     <div class="mb-3">
                                         <label for="email" class="form-label">Correo Electrónico</label>
-                                        <input type="email" class="form-control" id="email"
-                                            placeholder="Correo Electrónico">
+                                        <input type="email" class="form-control" id="email" name="email"
+                                            placeholder="Correo Electrónico" required>
                                     </div>
                                     <div class="mb-3">
                                         <label for="message" class="form-label">Mensaje</label>
-                                        <textarea class="form-control" id="message" rows="3"
-                                            placeholder="Mensaje"></textarea>
+                                        <textarea class="form-control" id="message" name="message" rows="3"
+                                            placeholder="Mensaje" required></textarea>
                                     </div>
                                     <button type="submit" class="btn btn-primary w-100">Enviar</button>
                                 </form>
