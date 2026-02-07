@@ -7,7 +7,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     }
 
     // 2. Verificación de reCAPTCHA
-    $recaptcha_secret = '6LcasmMsAAAAAJqGEi8FtYby3JHz9D039ClXxCFy'; // ¡IMPORTANTE! Reemplaza esto con tu Clave Secreta de Google
+    $recaptcha_secret = '6Lds7GMsAAAAADu_qDRHq0kOWmbUiGEB3q_Ep9o5'; 
     $recaptcha_response = $_POST['g-recaptcha-response'];
 
     if (empty($recaptcha_response)) {

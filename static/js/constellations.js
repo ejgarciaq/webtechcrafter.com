@@ -65,7 +65,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     this.y -= 10;
                 }
             }
-            
+
             this.x += this.directionX;
             this.y += this.directionY;
             this.draw();
@@ -110,20 +110,47 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     }
 
+    let isAnimating = true;
+    let animationId;
+
     // Bucle de animación
     function animate() {
-        requestAnimationFrame(animate);
         ctx.clearRect(0, 0, innerWidth, innerHeight);
 
         for (let i = 0; i < particlesArray.length; i++) {
             particlesArray[i].update();
         }
         connect();
+
+        if (isAnimating) {
+            animationId = requestAnimationFrame(animate);
+        }
     }
 
     // Inicializar y comenzar la animación
     init();
     animate();
+
+    // Control del botón de pausa/play
+    const toggleBtn = document.getElementById('toggle-constellations-btn');
+    if (toggleBtn) {
+        toggleBtn.addEventListener('click', () => {
+            isAnimating = !isAnimating;
+            const icon = toggleBtn.querySelector('i');
+
+            if (isAnimating) {
+                animate();
+                icon.classList.remove('fa-play');
+                icon.classList.add('fa-pause');
+                toggleBtn.title = "Pausar Animación";
+            } else {
+                cancelAnimationFrame(animationId);
+                icon.classList.remove('fa-pause');
+                icon.classList.add('fa-play');
+                toggleBtn.title = "Reanudar Animación";
+            }
+        });
+    }
 
     // Reajustar el canvas al cambiar el tamaño de la ventana
     window.addEventListener('resize', () => {

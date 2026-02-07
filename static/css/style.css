@@ -157,3 +157,32 @@ img {
   filter: drop-shadow(0 0 2px #fff) drop-shadow(0 0 10px #00d4ff);
   transform: scale(1.1);
 }
+
+/* Estilo para el wrapper del reCAPTCHA */
+.recaptcha-wrapper {
+  display: inline-block;
+  width: 304px;
+  height: 78px;
+  position: relative;
+  outline: 2px solid #212529;
+  outline-offset: -1px;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.recaptcha-wrapper iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100% !important;
+  height: 100% !important;
+  border: none !important;
+}
+
+/* Opcional: Ajustar el tamaño del reCAPTCHA en móvil */
+@media (max-width: 768px) {
+  .recaptcha-wrapper {
+    transform: scale(0.85);
+    transform-origin: left top;
+  }
+}
