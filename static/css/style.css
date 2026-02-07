@@ -72,12 +72,8 @@ img {
   white-space: nowrap;
   letter-spacing: .10em;
 
-  /* --- LA SOLUCIÓN AQUÍ --- */
-  /* clamp(mínimo, preferido, máximo) */
-  /* Esto hará que la letra se encoja sola antes de romper el padre */
   font-size: clamp(1.2rem, 3.8vw, 2.8rem);
 
-  /* Evita que el h2 sea más ancho que el div padre */
   max-width: 100%;
 
   animation:
@@ -111,22 +107,29 @@ img {
 @media (max-width: 1024px) {
   .texto-animado {
     white-space: normal;
-    /* Permite saltar de línea */
     border-right: none;
-    /* Quita el cursor para que no quede flotando */
-    animation: none;
-    /* Desactiva la animación de ancho */
     font-size: 1.5rem;
-    /* Tamaño fijo legible para móvil */
+    opacity: 0;
+    animation: mobileFadeIn 1.5s ease-out forwards;
+  }
+}
+
+@keyframes mobileFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
   }
 }
 
 .card-servicio-dark {
   background: #0b0e11 !important;
-  /* Un negro ligeramente distinto al fondo total */
   border: none;
   box-shadow: 0 4px 15px rgba(17, 93, 191, 0.2);
-  /* Sombra azul muy suave */
   border-radius: 15px;
 }
 
