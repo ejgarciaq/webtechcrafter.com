@@ -6,7 +6,39 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         die();
     }
 
-    // 2. Sanitización y Validación de Inputs
+    // 2. Verificación de reCAPTCHA
+    $recaptcha_secret = '6LcasmMsAAAAAJqGEi8FtYby3JHz9D039ClXxCFy'; // ¡IMPORTANTE! Reemplaza esto con tu Clave Secreta de Google
+    $recaptcha_response = $_POST['g-recaptcha-response'];
+
+    if (empty($recaptcha_response)) {
+        echo "Por favor, marca la casilla 'No soy un robot'.";
+        exit;
+    }
+
+    $verify_url = "https://www.google.com/recaptcha/api/siteverify";
+    $data = [
+        'secret' => $recaptcha_secret,
+        'response' => $recaptcha_response
+    ];
+
+    $options = [
+        'http' => [
+            'header' => "Content-type: application/x-www-form-urlencoded\r\n",
+            'method' => 'POST',
+            'content' => http_build_query($data)
+        ]
+    ];
+    
+    $context = stream_context_create($options);
+    $verify_result = file_get_contents($verify_url, false, $context);
+    $captcha_success = json_decode($verify_result);
+
+    if ($captcha_success->success == false) {
+        echo "Verificación de robot fallida. Por favor intenta de nuevo.";
+        exit;
+    }
+
+    // 3. Sanitización y Validación de Inputs
     // FILTER_SANITIZE_STRING está obsoleto en PHP 8.1+, usamos SPECIAL_CHARS
     $nombre = filter_input(INPUT_POST, 'name', FILTER_SANITIZE_SPECIAL_CHARS);
     $correo = filter_input(INPUT_POST, 'email', FILTER_SANITIZE_EMAIL);
