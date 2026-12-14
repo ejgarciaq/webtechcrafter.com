@@ -27,21 +27,22 @@
 
     <link rel="icon" href="static/img/favicon.ico" type="image/x-icon">
 
-    <link rel="stylesheet" href="static/css/style.css">
     <link rel="stylesheet" href="static/css/bootstrap.min.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="static/css/style.css">
 
     <link rel="canonical" href="https://www.webtechcrafter.com/">
 </head>
 
 <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
     <header class="position-relative overflow-hidden">
         <canvas id="constellation-canvas" class="position-absolute top-0 start-0 w-100 h-100"></canvas>
         <!-- Navbar -->
-        <nav class="navbar navbar-expand-lg navbar-dark bg-dark position-relative w-100">
-            <div class="container-fluid">
-                <a class="navbar-brand" href="#">
-                    <img src="static/img/logo.png" alt="Logo" class="d-inline-block align-text-top">
+        <nav class="navbar navbar-expand-lg navbar-dark position-relative w-100" aria-label="Navegación principal">
+            <div class="container">
+                <a class="navbar-brand" href="#" aria-label="Webtechcrafter - Inicio">
+                    <img src="static/img/logo.png" alt="Webtechcrafter" class="d-inline-block align-text-top">
                 </a>
 
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
@@ -71,105 +72,193 @@
         </nav>
         <!-- End Navbar -->
         <!-- Hero Section -->
-        <div
-            class="position-relative z-1 text-white d-flex flex-column justify-content-center align-items-center min-vh-100 p-4 text-center">
-
-            <div class="w-100 mb-4 d-flex justify-content-center">
-                <img src="static/img/desarrollo-web.png" alt="Estrategia y desarrollo por [Tu Nombre]"
-                    class="img-fluid rounded shadow" style="max-width: 350px; width: 100%; height: auto;">
-            </div>
-
-            <div class="w-100 w-md-75 contenedor-typewriter bg-black bg-opacity-25 p-4 rounded">
-                <h1 class="texto-animado mb-3 display-4 fw-bold">Software de impacto con visión estratégica</h1>
-
-                <p class="lead fs-2 mb-4">
-                    Soy <strong>Edson García</strong>. En Webtechcrafter, transformo tus ideas en herramientas digitales
-                    potentes y escalables.
-                </p>
-
-                <div class="d-flex flex-wrap justify-content-center gap-3">
-                    <a class="btn btn-primary btn-lg px-4 py-3 fw-bold" href="#servicios">
-                        Ver Soluciones
-                    </a>
-                    <a class="btn btn-light btn-lg px-4 py-3 fw-bold" href="#contacto">
-                        Agenda una Consultoría
-                    </a>
+        <div class="hero-section position-relative z-1 text-white">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-7">
+                        <span class="eyebrow mb-3"><i class="fa-solid fa-sparkles me-2" aria-hidden="true"></i>Desarrollo y tecnología a tu medida</span>
+                        <h1 class="hero-title mb-4">Soluciones digitales con visión estratégica</h1>
+                        <p class="hero-lead mb-4">
+                            Soy <strong>Edson García</strong>. En Webtechcrafter, convierto ideas y necesidades reales
+                            en herramientas digitales claras, potentes y preparadas para crecer.
+                        </p>
+                        <div class="d-flex flex-wrap gap-3">
+                            <a class="btn btn-brand-primary btn-lg px-4 py-3" href="#servicios">
+                                Explorar soluciones
+                            </a>
+                            <a class="btn btn-brand-outline btn-lg px-4 py-3" href="#contacto">
+                                Agendar una conversación
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-lg-5 text-center">
+                        <div class="hero-visual">
+                            <img src="static/img/desarrollo-web.png" alt="Desarrollo de soluciones digitales"
+                                class="img-fluid">
+                        </div>
+                    </div>
                 </div>
             </div>
-
         </div>
         <!-- End Hero Section -->
     </header>
 
-    <main class="container py-5">
+    <main id="contenido" class="container py-5">
         <!-- Services Section -->
-        <section id="servicios" class="container my-5">
-            <div class="text-center mb-5 text-white">
-                <h2 class="display-4">Nuestros Servicios</h2>
-                <p class="lead">Soluciones integrales para tu transformación digital</p>
+        <section id="servicios" class="services-section my-5" aria-labelledby="servicios-titulo">
+            <div class="section-heading text-center mb-5">
+                <span class="section-kicker">Soluciones profesionales</span>
+                <h2 id="servicios-titulo" class="display-5 fw-bold">Tecnología que mueve tu negocio</h2>
+                <p class="lead mb-0">Elige el nivel de acompañamiento que mejor se adapta a tus objetivos.</p>
             </div>
 
-            <div class="row g-6">
-                <div class="col-12 col-md-6 mb-1">
-                    <div class="card h-100 card-servicio-dark text-white p-3">
-                        <div class="card-body text-center">
-                            <div class="mb-3">
-                                <i class="fa-solid fa-laptop fa-2xl text-primary mb-3"></i>
-                            </div>
-                            <h5 class="card-title fw-bold">Desarrollo Web</h5>
-                            <p class="card-text">Diseñamos, programamos e implementamos sistemas escalables (ERP, CRM,
-                                Intranets y aplicaciones web
-                                ) creados específicamente para automatizar procesos clave y optimizar la gestión interna
-                                de su negocio.</p>
-                            <ul class="list-unstyled text-start mt-3">
-                                <li class="d-flex align-items-start mb-3">
-                                    <i class="fa-solid fa-check-circle text-primary me-3 mt-1"></i>
-                                    <span style="text-align: justify; line-height: 1.5;">Automatización de Procesos y
-                                        Flujos de Trabajo</span>
-                                </li>
-                                <li class="d-flex align-items-start mb-3">
-                                    <i class="fa-solid fa-check-circle text-primary me-3 mt-1"></i>
-                                    <span>Sistemas de Gestión (Inventario, Clientes, Facturación)</span>
-                                </li>
-                                <li class="d-flex align-items-start mb-3">
-                                    <i class="fa-solid fa-check-circle text-primary me-3 mt-1"></i>
-                                    <span>Integración con Tecnologías Existentes</span>
-                                </li>
-                            </ul>
-                        </div>
+            <div class="service-category mb-5">
+                <div class="category-heading">
+                    <div>
+                        <span class="category-number">01</span>
+                        <h3>Tecnología y soporte</h3>
                     </div>
+                    <p>Infraestructura, desarrollo y seguimiento para operar con más confianza.</p>
                 </div>
 
-                <div class="col-12 col-md-6 ">
-                    <div class="card h-100 card-servicio-dark text-white p-3">
-                        <div class="card-body text-center">
-                            <div class="mb-3">
-                                <i class="fa-solid fa-code fa-2xl text-primary mb-3"></i>
-                            </div>
-                            <h5 class="card-title fw-bold">Sistemas a Medida</h5>
-                            <p class="card-text">Creamos plataformas digitales profesionales y de alto impacto (Webs
-                                corporativas, E-commerce,
-                                Landing Pages) con un enfoque en la experiencia de usuario (UX/UI), la conversión de
-                                ventas y la presencia en línea.</p>
-                            <ul class="list-unstyled text-start mt-3">
-                                <li class="d-flex align-items-start mb-3">
-                                    <i class="fa-solid fa-check-circle text-primary me-3 mt-1"></i>
-                                    <span style="text-align: justify; line-height: 1.5;">Diseño Responsivo y Optimizado
-                                        para Móviles</span>
-                                </li>
-                                <li class="d-flex align-items-start mb-3">
-                                    <i class="fa-solid fa-check-circle text-primary me-3 mt-1"></i>
-                                    <span>E-commerce y Tiendas en Línea Personalizadas</span>
-                                </li>
-                                <li class="d-flex align-items-start mb-3">
-                                    <i class="fa-solid fa-check-circle text-primary me-3 mt-1"></i>
-                                    <span>SEO y Velocidad de Carga Optimizadas</span>
-                                </li>
+                <div class="row g-4">
+                    <article class="col-12 col-md-6 col-xl-3">
+                        <div class="service-card h-100">
+                            <div class="service-icon"><i class="fa-solid fa-code" aria-hidden="true"></i></div>
+                            <span class="service-badge">A medida</span>
+                            <h4>Desarrollo web y sistemas</h4>
+                            <p>Plataformas, aplicaciones y sitios creados para resolver procesos específicos de tu negocio.</p>
+                            <ul>
+                                <li>ERP, CRM e intranets</li>
+                                <li>Web corporativa y comercio digital</li>
+                                <li>Integraciones con herramientas existentes</li>
                             </ul>
+                            <a href="#contacto" class="card-link">Hablar de un proyecto <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
                         </div>
-                    </div>
+                    </article>
+
+                    <article class="col-12 col-md-6 col-xl-3">
+                        <div class="service-card h-100">
+                            <div class="service-icon"><i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i></div>
+                            <span class="service-badge">Flexible</span>
+                            <h4>Soporte técnico puntual</h4>
+                            <p>Asistencia enfocada cuando surge una incidencia o necesitas resolver una mejora concreta.</p>
+                            <ul>
+                                <li>Diagnóstico y corrección</li>
+                                <li>Configuración de herramientas</li>
+                                <li>Acompañamiento en la solución</li>
+                            </ul>
+                            <a href="#contacto" class="card-link">Solicitar asistencia <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="col-12 col-md-6 col-xl-3">
+                        <div class="service-card h-100">
+                            <div class="service-icon"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i></div>
+                            <span class="service-badge">Continuo</span>
+                            <h4>Soporte mensual</h4>
+                            <p>Un aliado tecnológico disponible para mantener tus plataformas, mejoras y operaciones.</p>
+                            <ul>
+                                <li>Revisión y mantenimiento</li>
+                                <li>Atención prioritaria</li>
+                                <li>Mejoras planificadas</li>
+                            </ul>
+                            <a href="#contacto" class="card-link">Crear un plan de apoyo <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="col-12 col-md-6 col-xl-3">
+                        <div class="service-card h-100">
+                            <div class="service-icon"><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i></div>
+                            <span class="service-badge">Eficiencia</span>
+                            <h4>Automatización, datos y M365</h4>
+                            <p>Conectamos información y procesos para reducir tareas manuales y mejorar la toma de decisiones.</p>
+                            <ul>
+                                <li>Automatización de flujos</li>
+                                <li>Organización de datos</li>
+                                <li>Microsoft 365 y colaborativos</li>
+                            </ul>
+                            <a href="#contacto" class="card-link">Optimizar procesos <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                        </div>
+                    </article>
                 </div>
 
+                <div class="compact-service mt-4">
+                    <div class="compact-service-icon"><i class="fa-solid fa-truck-fast" aria-hidden="true"></i></div>
+                    <div>
+                        <span class="service-badge">Operaciones</span>
+                        <h4 class="mb-1">Soluciones para logística</h4>
+                        <p class="mb-0">Herramientas digitales para seguimiento, coordinación y gestión operativa.</p>
+                    </div>
+                    <a href="#contacto" class="btn btn-brand-outline ms-lg-auto">Consultar opción</a>
+                </div>
+            </div>
+
+            <div class="service-category menus-category">
+                <div class="category-heading">
+                    <div>
+                        <span class="category-number">02</span>
+                        <h3>Menús digitales</h3>
+                    </div>
+                    <p>Una presentación moderna y práctica que convierte tu carta en una mejor experiencia.</p>
+                </div>
+
+                <div class="row g-4 align-items-stretch">
+                    <article class="col-12 col-lg-4">
+                        <div class="menu-card h-100">
+                            <div class="menu-card-top">
+                                <div class="menu-icon"><i class="fa-solid fa-bolt" aria-hidden="true"></i></div>
+                                <span class="menu-badge">Inicio rápido</span>
+                            </div>
+                            <h4>Menú Express</h4>
+                            <p class="menu-subtitle">Para lanzar una presencia digital simple y profesional.</p>
+                            <ul>
+                                <li><i class="fa-solid fa-check" aria-hidden="true"></i>Diseño adaptable a móvil</li>
+                                <li><i class="fa-solid fa-check" aria-hidden="true"></i>Carta organizada y accesible</li>
+                                <li><i class="fa-solid fa-check" aria-hidden="true"></i>Identidad visual esencial</li>
+                                <li><i class="fa-solid fa-check" aria-hidden="true"></i>Configuración lista para compartir</li>
+                            </ul>
+                            <a href="#contacto" class="btn btn-brand-outline w-100">Solicitar Menú Express</a>
+                        </div>
+                    </article>
+
+                    <article class="col-12 col-lg-4">
+                        <div class="menu-card menu-card-featured h-100">
+                            <div class="featured-label">Más completo</div>
+                            <div class="menu-card-top">
+                                <div class="menu-icon"><i class="fa-solid fa-link" aria-hidden="true"></i></div>
+                                <span class="menu-badge">Con conexión</span>
+                            </div>
+                            <h4>Menú Conecta</h4>
+                            <p class="menu-subtitle">Para interactuar con tus clientes y facilitar el contacto.</p>
+                            <ul>
+                                <li><i class="fa-solid fa-check" aria-hidden="true"></i>Todo lo incluido en Express</li>
+                                <li><i class="fa-solid fa-check" aria-hidden="true"></i>Enlaces a redes y canales</li>
+                                <li><i class="fa-solid fa-check" aria-hidden="true"></i>Acciones de WhatsApp configurables</li>
+                                <li><i class="fa-solid fa-check" aria-hidden="true"></i>Contenido organizado por categorías</li>
+                            </ul>
+                            <a href="#contacto" class="btn btn-brand-primary w-100">Solicitar Menú Conecta</a>
+                        </div>
+                    </article>
+
+                    <article class="col-12 col-lg-4">
+                        <div class="menu-card h-100">
+                            <div class="menu-card-top">
+                                <div class="menu-icon"><i class="fa-solid fa-gem" aria-hidden="true"></i></div>
+                                <span class="menu-badge">Experiencia premium</span>
+                            </div>
+                            <h4>Menú Pro</h4>
+                            <p class="menu-subtitle">Para crear una experiencia visual distintiva y orientada a resultados.</p>
+                            <ul>
+                                <li><i class="fa-solid fa-check" aria-hidden="true"></i>Todo lo incluido en Conecta</li>
+                                <li><i class="fa-solid fa-check" aria-hidden="true"></i>Diseño avanzado y personalizado</li>
+                                <li><i class="fa-solid fa-check" aria-hidden="true"></i>Destacado de productos o promociones</li>
+                                <li><i class="fa-solid fa-check" aria-hidden="true"></i>Configuración orientada a conversión</li>
+                            </ul>
+                            <a href="#contacto" class="btn btn-brand-outline w-100">Solicitar Menú Pro</a>
+                        </div>
+                    </article>
+                </div>
             </div>
         </section>
         <!-- End Services Section -->
@@ -333,7 +422,7 @@
                 </div>
             </div>
             <small class="justify-content-center d-flex">
-                &copy; 2025&nbsp;<a class="text-decoration-none text-white"
+                &copy; 2026&nbsp;<a class="text-decoration-none text-white"
                     href="https://www.webtechcrafter.com">webtechcrafter</a>&nbsp;| Todos los derechos reservados
             </small>
         </div>
