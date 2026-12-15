@@ -648,14 +648,18 @@ footer small {
 
 .download-hero #constellation-canvas {
   opacity: 0.42;
+  z-index: 0;
+  pointer-events: none;
 }
 
 .download-hero .btn-brand-primary,
 .download-hero .btn-primary {
-  --bs-btn-color: var(--white);
-  --bs-btn-hover-color: var(--white);
-  --bs-btn-active-color: var(--white);
-  color: var(--white) !important;
+  --bs-btn-color: var(--navy-950);
+  --bs-btn-hover-color: var(--navy-950);
+  --bs-btn-active-color: var(--navy-950);
+  position: relative;
+  z-index: 3;
+  color: var(--navy-950) !important;
 }
 
 .download-hero .btn-brand-primary:hover,
@@ -664,12 +668,13 @@ footer small {
 .download-hero .btn-primary:hover,
 .download-hero .btn-primary:focus,
 .download-hero .btn-primary:active {
-  color: var(--white) !important;
+  color: var(--navy-950) !important;
 }
 
 .download-hero-content {
   max-width: 760px;
   margin: 0 auto;
+  z-index: 2;
   text-align: center;
 }
 
@@ -715,6 +720,7 @@ footer small {
   width: 112px;
   margin: 2.25rem auto 0;
   padding: 0.7rem;
+  z-index: 2;
   border: 1px solid rgba(255, 255, 255, 0.16);
   border-radius: 24px;
   background: rgba(255, 255, 255, 0.08);
@@ -760,6 +766,14 @@ footer small {
   color: var(--muted) !important;
 }
 
+.download-feature-name {
+  color: #9e5b10;
+}
+
+.download-feature-icon {
+  color: #9e5b10;
+}
+
 .download-cta {
   margin-bottom: 0;
   color: var(--navy-950);
@@ -782,7 +796,7 @@ footer small {
 
 .portfolio-meta,
 .portfolio-icon {
-  color: var(--amber);
+  color: #9e5b10;
 }
 
 .portfolio-cta {
