@@ -119,6 +119,14 @@ header {
   transform: scaleX(1);
 }
 
+.navbar .nav-link.active {
+  color: var(--white);
+}
+
+.navbar .nav-link.active::after {
+  transform: scaleX(1);
+}
+
 .navbar-toggler {
   border-color: rgba(255, 255, 255, 0.5);
 }
@@ -760,6 +768,28 @@ footer small {
 
 .download-cta .lead {
   color: var(--muted);
+}
+
+.portfolio-intro h1,
+.portfolio-cta h2 {
+  color: var(--navy-950);
+}
+
+.portfolio-intro .lead,
+.portfolio-cta .lead {
+  color: var(--muted);
+}
+
+.portfolio-meta,
+.portfolio-icon {
+  color: var(--amber);
+}
+
+.portfolio-cta {
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background: var(--white);
+  box-shadow: var(--shadow);
 }
 
 @media (max-width: 991.98px) {

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio de Proyectos | Webtechcrafter</title>
+    <meta name="description"
+        content="Conozca los productos y sistemas desarrollados por Webtechcrafter: aplicaciones de escritorio, plataformas web y soluciones de gestión.">
+    <meta name="author" content="Edson García Quir">
+    <meta name="robots" content="index, follow">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.webtechcrafter.com/portafolio.html">
+    <meta property="og:title" content="Portafolio de Proyectos | Webtechcrafter">
+    <meta property="og:description" content="Productos y soluciones de software desarrollados por Webtechcrafter.">
+    <meta property="og:image" content="https://www.webtechcrafter.com/static/img/favicon.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Portafolio de Proyectos | Webtechcrafter">
+    <meta name="twitter:description" content="Productos y soluciones de software desarrollados por Webtechcrafter.">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="static/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="static/css/style.css">
+    <link rel="canonical" href="https://www.webtechcrafter.com/portafolio.html">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark position-relative w-100" aria-label="Navegación principal">
+        <div class="container">
+            <a class="navbar-brand" href="index.html" aria-label="Webtechcrafter - Inicio">
+                <img src="static/img/logo.png" alt="Webtechcrafter" class="d-inline-block align-text-top">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Abrir navegación">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#about">Sobre Mí</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#servicios">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="portafolio.html">Portafolio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pixalcatchr.html">PixalCatchr</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#contacto">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-5">
+        <section class="portfolio-intro text-center py-4 mb-4">
+            <h1 class="display-4 fw-bold">Portafolio</h1>
+            <p class="lead mx-auto mb-0" style="max-width: 760px;">Proyectos creados para resolver necesidades reales con
+                software mantenible, claro y útil.</p>
+        </section>
+
+        <section aria-labelledby="proyectos-title">
+            <h2 id="proyectos-title" class="visually-hidden">Proyectos</h2>
+            <div class="row g-4">
+                <div class="col-12 col-md-6">
+                    <article class="card h-100 card-servicio-dark p-3">
+                        <div class="card-body d-flex flex-column">
+                            <div class="text-center mb-3">
+                                <img src="static/img/icon.png" alt="Icono de PixalCatchr" class="mx-auto" style="max-height: 120px;">
+                            </div>
+                            <p class="portfolio-meta small mb-2">Aplicación de escritorio | Windows</p>
+                            <h2 class="h4 card-title fw-bold">PixalCatchr</h2>
+                            <p class="card-text flex-grow-1">Herramienta para capturar y recortar pantalla, con edición
+                                integrada y organización de imágenes por fecha.</p>
+                            <a href="pixalcatchr.html" class="btn btn-brand-primary align-self-start">Ver proyecto</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6">
+                    <article class="card h-100 card-servicio-dark p-3">
+                        <div class="card-body d-flex flex-column">
+                            <div class="text-center mb-3 portfolio-icon">
+                                <i class="fa-solid fa-file-invoice-dollar fa-4x" aria-hidden="true"></i>
+                            </div>
+                            <p class="portfolio-meta small mb-2">Sistema web | Caso de estudio</p>
+                            <h2 class="h4 card-title fw-bold">Sistema de Gestión de Planilla</h2>
+                            <p class="card-text flex-grow-1">Solución para centralizar la gestión de empleados, pagos,
+                                deducciones, permisos y reportes. Las capturas y el video demostrativo se publican solo
+                                con autorización del cliente y usando información anonimizada.</p>
+                            <a href="index.html#contacto" class="btn btn-brand-outline align-self-start">Consultar caso de estudio</a>
+                        </div>
+                    </article>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="portfolio-cta text-center py-5 mt-4">
+            <h2 class="h3 fw-bold">¿Tienes un proyecto en mente?</h2>
+            <p class="lead">Conversemos sobre la solución adecuada para tu negocio.</p>
+            <a href="index.html#contacto" class="btn btn-brand-primary btn-lg px-4">Contactar</a>
+        </section>
+    </main>
+
+    <footer class="bg-dark text-white py-4">
+        <div class="container text-center">
+            <small>&copy; 2026 <a class="text-decoration-none text-white" href="index.html">Webtechcrafter</a> |
+                Todos los derechos reservados</small>
+        </div>
+    </footer>
+
+    <script src="static/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
